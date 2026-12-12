@@ -31,6 +31,12 @@ import {
   SiMongodb,
   SiGreensock,
   SiCloudflareworkers,
+  SiSocketdotio,
+  SiJira,
+  SiConfluence,
+  SiJenkins,
+  SiCheckmarx,
+  SiModelcontextprotocol,
   SiCloudflare,
   SiOllama,
 } from 'react-icons/si'
@@ -48,6 +54,10 @@ import {
   TbMessageDots,
   TbInfinity,
   TbSparkles,
+  TbShieldCheck,
+  TbNetwork,
+  TbFileDescription,
+  TbGitPullRequest,
 } from 'react-icons/tb'
 
 type IconDef = { Icon: IconType; color?: string }
@@ -65,6 +75,7 @@ const ICONS: Record<string, IconDef> = {
   CSS3: { Icon: SiCss, color: '#1572B6' },
   SCSS: { Icon: SiSass, color: '#CC6699' },
   'Accessibility (WCAG)': { Icon: TbAccessible },
+  'Accessibility (WCAG, VoiceOver, JAWS, NVDA)': { Icon: TbAccessible },
   'React Native': { Icon: TbBrandReactNative, color: '#61DAFB' },
   'Node.js': { Icon: SiNodedotjs, color: '#5FA04E' },
   'Express.js': { Icon: SiExpress },
@@ -106,6 +117,22 @@ const ICONS: Record<string, IconDef> = {
   'Cloudflare Workers': { Icon: SiCloudflareworkers, color: '#F38020' },
   D1: { Icon: SiCloudflare, color: '#F38020' },
   Ollama: { Icon: SiOllama },
+  'Socket.IO': { Icon: SiSocketdotio },
+  Qase: { Icon: TbTestPipe },
+  'Test Automation': { Icon: TbTestPipe },
+  'Manual Testing with devices (MacBook, Windows, Chromebook, iPad)': { Icon: TbDeviceMobile },
+  Charles: { Icon: TbNetwork },
+  Checkmarx: { Icon: SiCheckmarx },
+  SonarQube: { Icon: TbShieldCheck, color: '#4E9BCD' },
+  'Claude Code': { Icon: SiClaude, color: '#D97757' },
+  'Claude Skills': { Icon: SiClaude, color: '#D97757' },
+  'MCP (Model Context Protocol)': { Icon: SiModelcontextprotocol },
+  'Spec-Driven Development': { Icon: TbFileDescription },
+  'Prompt Engineering': { Icon: TbSparkles },
+  'Cardinal (PR code reviews)': { Icon: TbGitPullRequest },
+  Jira: { Icon: SiJira, color: '#0052CC' },
+  Confluence: { Icon: SiConfluence, color: '#172B4D' },
+  Jenkins: { Icon: SiJenkins, color: '#D24939' },
 }
 
 const FALLBACK: IconDef = { Icon: TbCode }
