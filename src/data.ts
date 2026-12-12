@@ -239,6 +239,21 @@ export const projects: Project[] = [
     imageAlt: 'Folio home page with the headline "Curiosity looks good on paper" and a form to create a study book from a topic',
   },
   {
+    name: 'Warehouse Control — Role-Based Warehouse Workspace',
+    blurb:
+      'A full-stack workspace for a 5×5 warehouse: users inspect the live map and shuttle, technicians move pallets, and auditors review historical occupancy.',
+    points: [
+      'Built a React + TypeScript UI with role-based views for users, technicians, auditors, and admins.',
+      'Paired it with a separate Express + MongoDB API (its own repo) handling auth, access control, and pallet movement.',
+      'Wrote real-browser Playwright end-to-end tests using isolated sessions and generated test records.',
+      'Documented design decisions and AI-usage verification alongside the code.',
+    ],
+    tech: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Playwright'],
+    github: 'https://github.com/Tejas1252/warehouse-control-ui',
+    image: 'projects/warehouse-control.jpg',
+    imageAlt: 'Warehouse Control app showing a 5×5 storage floor map with free, occupied, and transfer locations plus capacity counts',
+  },
+  {
     name: 'i-Ready Connect',
     blurb:
       'A large-scale quiz and learning platform used by 300K+ students across devices.',
