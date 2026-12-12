@@ -30,6 +30,9 @@ import {
   SiGithubcopilot,
   SiMongodb,
   SiGreensock,
+  SiCloudflareworkers,
+  SiCloudflare,
+  SiOllama,
 } from 'react-icons/si'
 import {
   TbApi,
@@ -100,6 +103,9 @@ const ICONS: Record<string, IconDef> = {
   MongoDB: { Icon: SiMongodb, color: '#47A248' },
   GSAP: { Icon: SiGreensock, color: '#0AE448' },
   AI: { Icon: TbSparkles },
+  'Cloudflare Workers': { Icon: SiCloudflareworkers, color: '#F38020' },
+  D1: { Icon: SiCloudflare, color: '#F38020' },
+  Ollama: { Icon: SiOllama },
 }
 
 const FALLBACK: IconDef = { Icon: TbCode }

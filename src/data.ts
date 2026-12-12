@@ -201,6 +201,8 @@ export type Project = {
   tech: string[]
   live?: string
   github?: string
+  image?: string
+  imageAlt?: string
 }
 
 export const projects: Project[] = [
@@ -217,6 +219,24 @@ export const projects: Project[] = [
     tech: ['React', 'Node.js', 'Express', 'Gemini API', 'Netlify', 'Render', 'GitHub Actions'],
     live: 'https://poetic-praline-b09511.netlify.app/',
     github: 'https://github.com/Tejas1252/study-buddy',
+    image: 'projects/study-buddy.jpg',
+    imageAlt: 'Study Buddy app showing a sidebar of study tools — Simplify, Summary, Quiz, Flashcards — and a text input panel',
+  },
+  {
+    name: 'Folio — AI-Assisted Study Library',
+    blurb:
+      'A standalone study-book site that turns Wikipedia research and uploaded PDFs into organised books and section summaries, built for the Build with Codex challenge.',
+    points: [
+      'Built with AI coding tooling (Codex) as the development partner, from planning through testing.',
+      'Runs on Cloudflare Workers with a D1 database for accounts, books, and reading progress.',
+      'Generates section summaries from PDFs, with an optional local-AI mode via Ollama so document text stays on the user\'s machine.',
+      'Exports books and summaries as PDFs and saves per-section completion progress.',
+    ],
+    tech: ['TypeScript', 'Cloudflare Workers', 'D1', 'Ollama', 'AI'],
+    live: 'https://folio-library.folio-study-library.workers.dev/',
+    github: 'https://github.com/Tejas1252/folio-study-library',
+    image: 'projects/folio.jpg',
+    imageAlt: 'Folio home page with the headline "Curiosity looks good on paper" and a form to create a study book from a topic',
   },
   {
     name: 'i-Ready Connect',
